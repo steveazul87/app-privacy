@@ -5,7 +5,7 @@ All apps must point to the consolidated pages published from this repository. Th
 ## How it works
 
 - This repository is the single privacy site, published by GitHub Pages from `main` at `https://steveazul87.github.io/app-privacy/`.
-- Each app has one folder here: `petguardian/`, `festivos-colombia/`, `festivos-latam/`, `pico-y-placa/`, `simulador-creditos-colombia/`.
+- Each app has one folder here: `petguardian/`, `festivos-colombia/`, `festivos-latam/`, `mi-registro-salud/`, `pico-y-placa/`, `simulador-creditos-colombia/`.
 - The old per-app sites stay live as a fallback until the migration is verified for that app. Never delete or publish over them while store listings still reference them.
 - The migration has three levels per app, in order:
   1. In-app privacy link points to the new page (committed on 2026-11-24 in four apps).
@@ -20,6 +20,7 @@ All apps must point to the consolidated pages published from this repository. Th
 | PetGuardian | `/app-privacy/petguardian/` | `petguardian-privacy` | `lib/widgets/privacy_policy_link.dart` |
 | Mis Festivos Colombia (`mis_festivos_colombia`) | `/app-privacy/festivos-colombia/` | `festivos-colombia-privacy` | `lib/ui/home_screen.dart` |
 | Festivos Iberoamérica (`festivos_iberoamerica`) | `/app-privacy/festivos-latam/` | `festivos-latam-privacy` | `lib/ui/home_screen.dart` |
+| Mi Registro Salud (`mi_registro_salud`) | `/app-privacy/mi-registro-salud/` | none (new app) | none yet |
 | Pico y Placa (`pico_y_placa_colombia`) | `/app-privacy/pico-y-placa/` | `pico-placa-privacy` | none yet, no privacy link in the app |
 | Cuentas Claras (`simulador_creditos_colombia`) | `/app-privacy/simulador-creditos-colombia/` | none (new app, first release carries the link) | `lib/ui/simulator_screen.dart` |
 

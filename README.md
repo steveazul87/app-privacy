@@ -4,6 +4,7 @@ This repository contains the privacy policies for Steve's apps:
 
 - `festivos-colombia/`
 - `festivos-latam/`
+- `mi-registro-salud/`
 - `petguardian/`
 - `pico-y-placa/`
 - `simulador-creditos-colombia/`
